@@ -1,8 +1,11 @@
 <div align="center">
+  
 # Hi 👋, I'm Madhan Kumar S
 ### Full Stack Developer | React | React Native | Node
-</div>
+
 ---
+</div>
+
 
 I'm a passionate Software Engineer based in Bengaluru, currently building scalable web and mobile applications.
 
